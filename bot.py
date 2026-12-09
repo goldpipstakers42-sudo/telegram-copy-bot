@@ -30,6 +30,11 @@ DESTINATION_CHANNELS = [
     "@forextradingsignals181",
     "@educationalCommunity10",
     "@agagsgzvsvsjsksns",
+    "@TradeKnolageXauusd_queen1",
+    "@GoldSignals_T",
+    "@TradeInsightMaster19",
+    "@dailyGoldUpdatesnews",
+    "@GoldSupportHQLD",
 ]
 
 
